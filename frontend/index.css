@@ -1,3 +1,14 @@
-h1{
-    color:blue ;
+.card{
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    width: 350px;
+    text-align: center;
+    border-radius: 30px;
+    overflow: hidden;
+
+
+}
+.card img{
+    width: 100%;
 }
