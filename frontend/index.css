@@ -1,27 +1,72 @@
-.card{
+
+/* Body */
+body {
+    background-color: rgb(243, 235, 235);
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+}
+
+/* Navbar */
+.navbar {
+    border: 2px solid rgb(100, 100, 100);
+    border-radius: 25px;
+    background-color: whitesmoke;
+    padding: 20px;
+    margin: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Navbar Links */
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+/* Navbar Hover */
+.navbar a:hover {
+    background-color: rgb(199, 135, 103);
+    border-radius: 15px;
+    color: white;
+}
+
+/* User Card */
+.card {
     border-style: solid;
     border-width: 2px;
     border-color: black;
-    width: 350px;
+    width: 300px;
     text-align: center;
-    border-radius: 30px;
+    border-radius: 20px;
     overflow: hidden;
-    margin-top: 100px;
+    margin-top: 45px;
     margin-left: auto;
     margin-right: auto;
-
+    background-color: beige;
 }
-.card img{
+
+/* Card Image */
+.card img {
     width: 100%;
 }
-.card button{
-    width: 70%;
+
+/* Card Buttons */
+.card button {
+    width: 45%;
     border-radius: 30px;
     margin-bottom: 15px;
-    padding: 15px;
+    padding: 8px;
     cursor: pointer;
 }
-.card button:hover{
-    background-color:rgb(199, 135, 103) ;
 
+/* Button Hover */
+.card button:hover {
+    background-color: rgb(199, 135, 103);
+    color: white;
 }
